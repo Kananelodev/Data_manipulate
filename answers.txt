@@ -1,0 +1,11 @@
+# Comprehension Question 1 — Lists and Tuples
+
+# Answer here
+
+# Comprehension Question 2 — Sets and Duplicates
+
+# Answer here
+
+# Comprehension Question 3 — Choosing the Right Data Structure
+
+# Answer here
